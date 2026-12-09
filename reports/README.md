@@ -2,6 +2,7 @@
 
 Newest first. `latest.md` always mirrors the most recent run.
 
+- [2026-12-10](2026-12-10.md)
 - [2026-12-08](2026-12-08.md)
 - [2026-12-03](2026-12-03.md)
 - [2026-12-02](2026-12-02.md)
